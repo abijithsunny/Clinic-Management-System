@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Token Generator - ClinicCare</title>
+  <link rel="stylesheet" href="token.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🏥 ClinicCare</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="#">Appointments</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="token-section">
+    <h2>Generate Your Clinic Token</h2>
+    <p>Click the button below to generate a unique token number for your visit.</p>
+    <button onclick="generateToken()">Generate Token</button>
+    <div class="token-display" id="tokenDisplay">Your Token: --</div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ClinicCare. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function generateToken() {
+  const token = "TKN" + Math.floor(1000 + Math.random() * 9000); // e.g. TKN1234
+  document.getElementById("tokenDisplay").innerText = "Your Token: " + token;
+
+  // Optional: Store in localStorage or Firebase here
+}
+
+  </script>
+</body>
+</html>

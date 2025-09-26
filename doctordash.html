@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doctor Dashboard - ClinicCare</title>
+  <link rel="stylesheet" href="doctordash.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🏥 ClinicCare</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Appointments</a></li>
+        <li><a href="#">Patients</a></li>
+        <li><a href="#">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="dashboard">
+    <h2>Welcome, Dr. Smith</h2>
+
+    <!-- Quick Stats -->
+    <div class="stats">
+      <div class="card">
+        <h3>Today's Appointments</h3>
+        <p id="todayCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Patients Treated</h3>
+        <p id="patientsCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Pending Reports</h3>
+        <p id="reportsCount">0</p>
+      </div>
+    </div>
+
+    <!-- Appointment Table -->
+    <div class="appointments">
+      <h3>Upcoming Appointments</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Token</th>
+            <th>Patient Name</th>
+            <th>Time</th>
+            <th>Reason</th>
+          </tr>
+        </thead>
+        <tbody id="appointmentList">
+          <!-- JS will load appointments -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ClinicCare. All rights reserved.</p>
+  </footer>
+
+  <script src="doctordash.js"></script>
+</body>
+</html>
